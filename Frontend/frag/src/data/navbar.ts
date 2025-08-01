@@ -1,16 +1,39 @@
-export const navLeftList = [
-  { name: "Collection", path: "/" },
-  { name: "Quiz", path: "/" },
-  { name: "Blog", path: "/" },
-];
+import { UserRound, Search, Bookmark } from "lucide-react";
 
-export const navRightList = [
-  { name: "Search", path: "/" },
+export const navMidList = [
+  {
+    name: "Find Your Vibe",
+    path: "/",
+  },
+  { name: "Dupe Finder", path: "/" },
+  { name: "Scentboard", path: "/" },
   { name: "About", path: "/" },
-  { name: "Account", path: "/" },
+  { name: "Contact Us", path: "/" },
 ];
 
-export const navList = [...navLeftList, ...navRightList]; //??
+// type personalType = {
+//   name: string;
+//   icon: React.JSX.Element;
+//   path: string;
+// }
+
+export const personal = [
+  {
+    name: "User",
+    icon: UserRound,
+    path: "/",
+  },
+  {
+    name: "Search",
+    icon: Search,
+    path: "/",
+  },
+  {
+    name: "Bookmark",
+    icon: Bookmark,
+    path: "/",
+  },
+];
 
 export const sheetNavList = [
   { name: "Collection", path: "/" },

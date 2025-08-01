@@ -19,10 +19,25 @@ export interface brandsLogo {
   bgColor?: string;
 }
 
+//TODO: make it global
+// export interface FragranceDetails {
+//   id: string;
+//   name: string;
+//   brand: string;
+//   description: string;
+//   details: string;
+//   image: string;
+//   keynotes: string[];
+//   keynotesImage: string[];
+//   ingredients: string;
+//   howToUse: string;
+// }
+// make it global
 export interface AzzaroFragrance {
   id: string;
   name?: string;
   image?: string;
+  brand: string;
 }
 
 export const fragrances: Fragrance[] = [
@@ -208,21 +223,26 @@ export const azzaroCollection: AzzaroFragrance[] = [
   {
     id: "Azzaro Chrome",
     image: azzaroFragrances.azzaroChrome,
+    brand: "Azzaro",
   },
   {
     id: "Azzaro Pour Homme",
     image: azzaroFragrances.azzaroPourHomme,
+    brand: "Azzaro",
   },
   {
     id: "Azzaro The Most Wanted Parfum",
     image: azzaroFragrances.azzaroWantedParfum,
+    brand: "Azzaro",
   },
   {
     id: "Azzaro The Most Wanted",
     image: azzaroFragrances.azzaroTheMostWanted,
+    brand: "Azzaro",
   },
   {
     id: "Azzaro Wanted by Night",
     image: azzaroFragrances.azzaroTheMostWantedByNight,
+    brand: "Azzaro",
   },
 ];

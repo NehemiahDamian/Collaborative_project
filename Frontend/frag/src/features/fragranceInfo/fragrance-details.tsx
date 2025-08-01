@@ -125,7 +125,7 @@ export const FragranceDetails = ({ fragrance }: FragranceDetailsProps) => {
       </div>
 
       <div className="mt-[200px]">
-        <YouMayAlsoLike />
+        <YouMayAlsoLike sectionTitle="More Perfume" />
       </div>
     </>
   );

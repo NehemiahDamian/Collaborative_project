@@ -1,5 +1,8 @@
 import { HomeButton } from "./home-button";
-import { images } from "@/constants";
+import { images, homePageImages } from "@/constants";
+import { FragranceBrands } from "@/features/dashboard/fragrance-brands";
+import { YouMayAlsoLike } from "@/features/fragranceInfo/you-may-also-like";
+import { BrowseButton } from "@/components/shared/browse-button";
 
 export const Home = () => {
   return (
@@ -36,6 +39,30 @@ export const Home = () => {
             true individuality. the exhaustive assortment of perfumes we produce
             is aimed to fill your day with love, passion & tenderness.
           </p>
+        </div>
+      </div>
+
+      <section className="mt-16">
+        <div className="flex justify-center items-center">
+          <img
+            src={homePageImages.lastingFreshness}
+            alt="lasting freshness image"
+          />
+        </div>
+      </section>
+
+      <div className="mt-32">
+        <FragranceBrands />
+        <div className="flex justify-center mt-8">
+          {/* //TODO: add navigation */}
+          <BrowseButton buttonName="Browse More" />
+        </div>
+      </div>
+      <div className="mt-16">
+        <YouMayAlsoLike sectionTitle="More Perfume" />
+        <div className="flex justify-center mt-8">
+          {/* //TODO: add navigation */}
+          <BrowseButton buttonName="Browse More" />
         </div>
       </div>
     </div>
