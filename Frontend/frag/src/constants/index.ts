@@ -41,6 +41,9 @@ import azzaroWantedParfum from "@/assets/img/azzaro/azzaro-the-most-wanted-parfu
 import azzaroTheMostWanted from "@/assets/img/azzaro/azzaro-the-most-wanted.png";
 import azzaroTheMostWantedByNight from "@/assets/img/azzaro/Azzaro-Wanted-by-Night.png";
 
+//home page
+import lastingFreshness from "@/assets/img/homepage/lasting-freshness.png";
+
 export const images = {
   modelFrag,
   ysl,
@@ -86,4 +89,8 @@ export const azzaroFragrances = {
   azzaroWantedParfum,
   azzaroTheMostWanted,
   azzaroTheMostWantedByNight,
+};
+
+export const homePageImages = {
+  lastingFreshness,
 };

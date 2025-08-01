@@ -21,4 +21,9 @@ export const youMayAlsoLike: youMayAlsoLike[] = [
     name: "Bleu de Chanel",
     image: images.blueDeChanel,
   },
+  {
+    id: "4",
+    name: "Y Eau de Parfum",
+    image: images.ysl,
+  },
 ];

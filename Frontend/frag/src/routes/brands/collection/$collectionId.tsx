@@ -5,7 +5,6 @@ import { FragranceCollection } from "@/features/dashboard/fragrance-collection";
 
 const brandCollections: Record<string, AzzaroFragrance[]> = {
   "5": azzaroCollection,
-  // Add more: "6": blendOud[0], "19": dior[0], etc.
 };
 
 export const Route = createFileRoute("/brands/collection/$collectionId")({
